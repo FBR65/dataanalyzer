@@ -444,7 +444,7 @@ docker-compose up -d --build
 
 ## License
 
-GNU AFFERO GENERAL PUBLIC LICENSE Version 3
+MIT License
 
 ---
 
